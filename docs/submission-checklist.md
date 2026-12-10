@@ -1,6 +1,7 @@
 # Long Tail submission checklist
 
-Status at prototype handoff: **local only. Not submitted. GitHub not published.**
+Status: **public GitHub repository published with 15 files. Not submitted yet.**
+Repository: https://github.com/achdhaw/long-tail-coingecko-agent
 
 ## Official requirements to satisfy before submitting
 
@@ -10,18 +11,17 @@ Status at prototype handoff: **local only. Not submitted. GitHub not published.*
       personal account without explicit user direction.
 - [ ] Put the Analyst key only in a local `.env`/shell environment. Verify
       `git status` and the public repo contain no real key.
-- [ ] Publish this repository as a **public GitHub repo** only after explicit
-      user approval for that publication.
-- [ ] Regenerate `examples/live-demo-output.md` with a fresh run.
-- [ ] Add 2–4 real screenshots or GIFs to the README (terminal run, memo
-      findings, Solana section, tests). Do not fabricate screenshots.
-- [ ] Record a demo video of **up to 3 minutes** using
-      `docs/demo-script.md`; make it viewable by anyone with the link.
-- [ ] Confirm the README still contains setup steps, `.env.example`,
-      “How CoinGecko API is used”, “How Solana is used”, screenshots/GIFs,
+- [x] Publish this repository as a **public GitHub repo** with 15 files.
+- [x] Regenerate `examples/live-demo-output.md` with a fresh run.
+- [x] Add 3 real screenshots to the README: terminal run and memo, Solana
+      and GeckoTerminal section, and unit tests.
+- [x] Create a 46 second demo video at `docs/assets/demo-video.mp4` showing
+      the command, memo output, Solana section, evidence ledger, and tests.
+- [x] Confirm the README contains setup steps, `.env.example`,
+      "How CoinGecko API is used", "How Solana is used", screenshots, video,
       and what was built during the hackathon.
-- [ ] Attribute CoinGecko/GeckoTerminal data wherever shown, including video
-      frames, following CoinGecko's attribution guide.
+- [x] Attribute CoinGecko/GeckoTerminal data in the screenshots and video
+      frames.
 - [ ] Submit through the official AI Agents track listing before the
       deadline shown there. The listing text read during prototyping did not
       show the submission clock in the page body; re-check the live listing
@@ -33,7 +33,7 @@ Status at prototype handoff: **local only. Not submitted. GitHub not published.*
 
 ## Prize honesty
 
-The official listing states USDC only for 1st–3rd place: 3,000 / 2,000 /
+The official listing states USDC only for 1st-3rd place: 3,000 / 2,000 /
 1,250 USDC, plus API plans. Treat all of it as **potential**, not income,
 until Superteam actually pays and the funds are received/withdrawable.
 
