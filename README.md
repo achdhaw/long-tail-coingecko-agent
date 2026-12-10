@@ -8,6 +8,20 @@ every figure is traceable to a source URL and retrieval time.
 
 ![Architecture](docs/assets/architecture.svg)
 
+## Demo screenshots and video
+
+Real local terminal output, rendered without changing values. Data by
+CoinGecko / GeckoTerminal.
+
+![Real demo command and CoinGecko memo](docs/assets/01-demo-command-memo.png)
+
+![Solana read-only check and GeckoTerminal DEX snapshot](docs/assets/02-solana-geckoterminal.png)
+
+![Real unit test run](docs/assets/03-unit-tests.png)
+
+[Watch the 46 second demo video](docs/assets/demo-video.mp4). It shows the
+command, memo output, Solana section, evidence ledger, and unit tests.
+
 > **Safety boundary:** this prototype does not trade, connect a wallet, sign a
 > transaction, move funds, or make a buy/sell recommendation. It is research
 > triage for a human reviewer.
@@ -142,9 +156,9 @@ The deterministic agent adds caution points for:
 
 Verdicts are review triage only:
 
-- `0–29`: no major flag from these rules;
-- `30–54`: review before action;
-- `55–100`: high review priority.
+- `0-29`: no major flag from these rules;
+- `30-54`: review before action;
+- `55-100`: high review priority.
 
 ## Repository layout
 
@@ -160,7 +174,12 @@ Verdicts are review triage only:
 ├── scripts/demo.sh
 ├── examples/live-demo-output.md
 ├── docs/
-│   ├── assets/architecture.svg
+│   ├── assets/
+│   │   ├── architecture.svg
+│   │   ├── 01-demo-command-memo.png
+│   │   ├── 02-solana-geckoterminal.png
+│   │   ├── 03-unit-tests.png
+│   │   └── demo-video.mp4
 │   ├── demo-script.md
 │   └── submission-checklist.md
 └── tests/test_agent.py
@@ -189,8 +208,8 @@ cross-checks and explicit limitations.
 - Keyless mode can hit shared-IP rate limits; retries/backoff/cache reduce
   fragility, but submission recording should use the claimed Analyst key
   locally or a fresh keyless run. Use `--no-cache` for a fresh capture.
-- A public UI, screenshots/GIFs, and a ≤3-minute demo video still need to be
-  produced before submission.
+- There is no public UI yet. The repository includes real terminal
+  screenshots and a 46 second demo video.
 - Future work: same-category comparables, holder concentration from an
   approved data source, scheduled monitoring, and a small web UI. None of
   those should add trading or fund movement without a separate safety review.
