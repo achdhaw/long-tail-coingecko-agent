@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "long-tail-coingecko-agent"
+version = "0.1.0"
+description = "Source-grounded token due-diligence memo agent using CoinGecko data and Solana read-only RPC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Long Tail CoinGecko Agent contributors" }]
+dependencies = []
+
+[project.scripts]
+longtail-agent = "longtail_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
